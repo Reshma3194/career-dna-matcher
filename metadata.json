@@ -1,0 +1,6 @@
+{
+  "name": "Career DNA Matcher",
+  "description": "AI-powered candidate profile analyzer that evaluates trajectory, learning speed, and career signals to match candidates by DNA instead of static keyword matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
